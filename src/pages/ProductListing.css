@@ -1,0 +1,22 @@
+.listing-heading {
+  font-size: clamp(2rem, 3vw, 2.4rem);
+  margin-bottom: 1.75rem;
+  letter-spacing: -0.03em;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.6rem;
+}
+
+@media (max-width: 640px) {
+  .product-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1.1rem;
+  }
+
+  .listing-heading {
+    font-size: 1.85rem;
+  }
+}

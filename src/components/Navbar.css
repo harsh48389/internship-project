@@ -1,0 +1,67 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.4rem;
+  background: rgba(10, 16, 31, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.navbar__brand {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+  position: relative;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.navbar__brand::after {
+  content: "Shop";
+  position: absolute;
+  right: -4.8rem;
+  top: 0.15rem;
+  color: var(--color-accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.navbar__cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(247, 181, 73, 0.12);
+  border: 1px solid rgba(247, 181, 73, 0.22);
+  color: var(--color-text);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.navbar__cart-link:hover {
+  transform: translateY(-1px);
+  background: rgba(247, 181, 73, 0.18);
+}
+
+.navbar__cart-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  color: #0d131e;
+  font-size: 0.78rem;
+  font-weight: 700;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.05);
+}
